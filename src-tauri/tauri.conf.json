@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "重岳龙泡泡",
+  "productName": "LoongBubbles",
   "version": "0.1.0",
   "identifier": "com.loongbubbles.chongyue",
   "build": {
